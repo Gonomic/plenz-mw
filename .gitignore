@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.egg-info/
+
+# Geheimen — NOOIT naar remote pushen
+.env*
+# Maar .example-templates mogen wel bij de repo
+!.env*.example
